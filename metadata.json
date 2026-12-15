@@ -1,0 +1,6 @@
+{
+  "name": "Açaí com Leite Ninhooo",
+  "description": "Site demonstrativo para a açaiteria fictícia Açaí com Leite Ninhooo, com cardápio ilustrado, montador interativo de copos em tempo real, carrinho e pedido via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
